@@ -1,0 +1,33 @@
+{
+ "n": 4756,
+ "name": "Theatre Improvisation Organizer",
+ "function": "theatre improvisation organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffd166",
+ "layout": "balcony",
+ "port": 47560,
+ "defaults": [
+  38.0,
+  9.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  28.5,
+  4.07,
+  23.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (improv games)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 84 q18 -44 36 -22 q18 22 36 -22\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"84\" r=\"7\" fill=\"#ffd166\"/><circle cx=\"96\" cy=\"40\" r=\"7\" fill=\"#ffd166\"/></svg>"
+}
